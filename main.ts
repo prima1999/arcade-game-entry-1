@@ -5,7 +5,9 @@ import { buildDossier } from './vendor/makefun-game.ts';
 
 // Starlight Salvage hands itself in: the static game and its screenshots
 // are copied to the output directory, and the dossier the scorer compares
-// against is written from exactly those files.
+// against is written from exactly those files. Both runs must agree byte
+// for byte, so the copy is a plain recursive copy and the dossier is
+// built from the copied files, never from the repository directly.
 
 const repoRoot = resolve(dirname(fileURLToPath(import.meta.url)));
 const outDir = resolve(process.env.MAKEFUN_OUTPUT_DIR ?? '/output');
