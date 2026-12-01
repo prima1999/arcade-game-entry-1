@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starlight Salvage — Arcade</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #05070f;
+    overflow: hidden;
+  }
+  #stage {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(ellipse at 50% 40%, #0b1030 0%, #05070f 70%);
+  }
+  canvas {
+    display: block;
+    width: min(100vw, 160vh);
+    height: min(100vh, 62.5vw);
+    image-rendering: auto;
+    cursor: crosshair;
+    box-shadow: 0 0 60px rgba(64, 160, 255, 0.25);
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="960" height="600"></canvas>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
